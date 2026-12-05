@@ -15,9 +15,9 @@ The first setup requires an internet connection and enough free disk space/RAM f
 
 ## Codex Free
 
-This repository also includes **Codex Free.bat**, which installs the OpenAI Codex CLI, sets up Ollama, downloads Qwen2.5-Coder 7B, and launches Codex against the local model.
+This repository also includes **CodexFree.bat**, which installs the OpenAI Codex CLI, sets up Ollama, downloads Qwen2.5-Coder 7B, and launches Codex against the local model.
 
-1. Download **Codex Free.bat**.
+1. Download **CodexFree.bat**.
 2. Double-click it.
 3. Wait for installation and model download.
 4. Codex starts using Ollama's local provider.
