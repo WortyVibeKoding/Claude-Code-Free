@@ -1,65 +1,71 @@
-# Claude Code Free
+<div align="center">
 
-Run **Claude Code** with the local **Qwen2.5-Coder 7B** model through Ollama on Windows.
+# ⚡ CLAUDE CODE FREE
 
-The included one-click batch file installs Ollama (if needed), downloads the model, and launches Claude Code.
+### Your local AI coding setup. One click. No API bill.
 
-## Quick start
+**Claude Code + Ollama + Qwen2.5-Coder 7B**
 
-1. Open this repository.
-2. Download **Claude Code Free.bat**.
-3. Double-click the BAT file.
-4. Wait for Ollama and the model to install, then Claude Code starts.
+[🚀 Quick start](#-quick-start) · [✨ Features](#-what-you-get) · [🛠 Requirements](#-requirements) · [❓ Troubleshooting](#-troubleshooting)
 
-The first setup requires an internet connection and enough free disk space/RAM for the model. Model download time depends on your connection.
+---
 
-## Codex Free
+</div>
 
-This repository also includes **CodexFree.bat**, which installs the OpenAI Codex CLI, sets up Ollama, downloads Qwen2.5-Coder 7B, and launches Codex against the local model.
+## ✨ What you get
 
-1. Download **CodexFree.bat**.
-2. Double-click it.
-3. Wait for installation and model download.
-4. Codex starts using Ollama's local provider.
+A simple Windows launcher that prepares a local coding environment for you:
 
-The Codex launcher uses the documented local-provider mode: `codex --oss --local-provider ollama -m qwen2.5-coder:7b`.
+- **Claude Code** — your coding agent.
+- **Ollama** — runs the model locally on your computer.
+- **Qwen2.5-Coder 7B** — the coding model used by this setup.
+- **One-click setup** — the BAT checks for required tools, installs what's missing, downloads the model and starts the launcher.
 
-## What it installs
+## 🚀 Quick start
 
-- [Ollama](https://ollama.com/) — runs the model locally.
-- `qwen2.5-coder:7b` — the selected coding model.
-- Claude Code, when using the Claude Code launcher.
-- [OpenAI Codex CLI](https://github.com/openai/codex), when using the Codex launcher.
+1. Open **[Claude Code Free.bat](./Claude%20Code%20Free.bat)**.
+2. Choose **Download** (or **Raw**) to save the file.
+3. Double-click the downloaded BAT file.
+4. Let the setup finish. The first run downloads the model and may take a while.
+5. Follow any prompts shown in the terminal.
 
-## Is it free?
+> **Tip:** Keep the terminal window open while setup runs. The first model download is several gigabytes.
 
-Model inference is local: these launchers do not require paid model API usage for the local Qwen model. Ollama and the Qwen model can be used locally at no model-usage charge.
+## 🛠 Requirements
 
-**Important:** Claude Code and OpenAI Codex are separate coding-agent products, each subject to its own terms and availability. This repository does not provide an Anthropic or OpenAI subscription. Hardware, electricity, and internet costs may apply.
-
-## Requirements
-
-- Windows 10/11
-- Windows Package Manager (`winget` / Microsoft App Installer)
+- Windows 10 or Windows 11
 - Internet connection for initial installation and model download
-- Node.js LTS (the Codex launcher installs it if missing)
-- Sufficient free disk space and memory to run a 7B model (performance depends on your hardware)
+- Windows Package Manager (**winget**, included with Microsoft App Installer)
+- Enough free disk space, RAM and compatible hardware for a 7B model
 
-## Troubleshooting
+## 🔒 Local model and costs
 
-- If `winget` is missing, install **App Installer** from Microsoft Store.
-- If Windows cannot find Ollama immediately after installation, close the terminal and run the BAT file again.
-- If the model download fails, check your connection and disk space, then rerun the BAT file.
-- Update Ollama if its Codex integration or local provider options are unavailable.
+Qwen inference runs locally through Ollama. This project does not provide an Anthropic subscription or API credits. Claude Code and all third-party software remain subject to their own terms, availability and licensing.
 
-## Official documentation
+Local inference itself does not incur per-token API charges, but your computer's hardware, electricity and internet connection are still used.
 
-- [Ollama download](https://ollama.com/download)
-- [Ollama Codex integration](https://docs.ollama.com/integrations/codex)
-- [OpenAI Codex CLI](https://github.com/openai/codex)
-- [Claude Code setup](https://code.claude.com/docs/en/setup)
-- [Qwen2.5-Coder on Ollama](https://ollama.com/library/qwen2.5-coder)
+## ❓ Troubleshooting
 
-## License
+| Problem | What to try |
+|---|---|
+| `winget` is not found | Install or update **App Installer** from Microsoft Store. |
+| Ollama is not found after installation | Close the terminal, reopen the BAT and run it again. |
+| Model download fails | Check your internet connection and available disk space, then rerun the BAT. |
+| The model is slow | Close memory-heavy apps. Performance depends on your CPU, RAM and GPU. |
+| Windows warns about the BAT | Only run it if you have reviewed and trust the file's contents. |
 
-No license is currently specified for this repository. The included software and model are governed by their respective upstream licenses and terms.
+## 📚 Official resources
+
+- [Claude Code documentation](https://code.claude.com/docs/en/setup)
+- [Ollama downloads](https://ollama.com/download)
+- [Qwen2.5-Coder model on Ollama](https://ollama.com/library/qwen2.5-coder)
+
+---
+
+<div align="center">
+
+**Made for people who want to code with local AI.**
+
+If this project helps you, consider giving the repository a ⭐
+
+</div>
